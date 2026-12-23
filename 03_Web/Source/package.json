@@ -1,0 +1,21 @@
+{
+  "name": "source",
+  "version": "1.0.0",
+  "description": "",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test ../../04_Simulation/Tests/*.test.mjs",
+    "browser": "node test.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "esbuild": "0.25.12",
+    "lucide": "0.554.0",
+    "playwright-core": "1.56.1",
+    "three": "0.180.0"
+  }
+}

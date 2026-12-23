@@ -1,0 +1,177 @@
+import {chromium} from '../../03_Web/Source/node_modules/playwright-core/index.mjs'
+import {fileURLToPath,pathToFileURL} from 'node:url'
+import {resolve} from 'node:path'
+import {mkdirSync,writeFileSync,readFileSync} from 'node:fs'
+import assert from 'node:assert/strict'
+const root=fileURLToPath(new URL('../../',import.meta.url))
+const dir=resolve(root,'10_Studio/验收/键盘与触控')
+mkdirSync(dir,{recursive:true})
+const browser=await chromium.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true,args:['--enable-gpu','--ignore-gpu-blocklist','--use-angle=d3d11']})
+const url=pathToFileURL(resolve(root,'03_Web/EV_DigitalTwin.html')).href
+const logs=[]
+try{
+ for(const [width,height] of [[390,844],[1024,768],[1440,900]]){
+   const touch=width===390
+   const page=await browser.newPage({viewport:{width,height},offline:true,isMobile:touch,hasTouch:touch,acceptDownloads:true,reducedMotion:'reduce'})
+   page.setDefaultTimeout(14000)
+   const errors=[]
+   const note={width,height,touch,version:browser.version(),errors,tests:[]}
+   logs.push(note)
+   page.on('pageerror',e=>{console.error(e);errors.push(e.message)})
+   const click=s=>touch?page.tap(s):page.click(s)
+   const press=k=>page.keyboard.press(k)
+   const wait=t=>page.waitForTimeout(t)
+   const pass=m=>{note.tests.push(m);console.log(width,m)}
+   const capture=async name=>{await wait(150);await page.screenshot({path:dir+'/'+width+'_'+name+'.png'})}
+   const focus=selector=>page.locator(selector).first().focus()
+   const isFocused=sel=>page.evaluate(sel=>document.activeElement.matches(sel),sel)
+   const arm='.labSheet:visible '
+   const act=k=>arm+'[data-action="'+k+'"]'
+   await page.goto(url+'#showroom')
+   await page.waitForSelector('#loading',{state:'detached'})
+   await wait(550)
+   assert.ok(await page.evaluate(()=>matchMedia('(prefers-reduced-motion: reduce)').matches))
+   const paint='[data-paint="2"]'
+   await focus('[data-paint="1"]');await press('Tab')
+   assert.ok(await isFocused(paint))
+   assert.equal(await page.locator(paint).evaluate(e=>getComputedStyle(e).outlineStyle),'solid')
+   await press('Enter');await wait(140)
+   assert.equal(await page.getAttribute(paint,'aria-pressed'),'true')
+   await capture('01_选色与焦点')
+   await click('#sr-orbit')
+   await page.waitForSelector('#sr-orbit[aria-pressed=true]')
+   await click('#sr-home')
+   await page.waitForSelector('#sr-orbit[aria-pressed=false]')
+   await wait(380)
+   pass('键盘焦点与车漆、环绕和返回、减少动效')
+   if(touch){
+     const session=await page.context().newCDPSession(page)
+     const start=await page.locator('[data-spot="2"]').boundingBox()
+     const finger=async(type,positions)=>session.send('Input.dispatchTouchEvent',{type,touchPoints:positions.map(([x,y],id)=>({x,y,id}))})
+     await finger('touchStart',[[90,362]])
+     for(let i=1;i<=12;i++)await finger('touchMove',[[90+i*9,362-i*2]])
+     await finger('touchEnd',[])
+     await wait(600)
+     const end=await page.locator('[data-spot="2"]').boundingBox()
+     assert.ok(start&&end&&Math.hypot(end.x-start.x,end.y-start.y)>5,JSON.stringify({start,end}))
+     note.drag={start,end}
+     await capture('02_触控旋转')
+     const spots=await page.locator('[data-spot]:visible').evaluateAll(all=>all.map(e=>e.getBoundingClientRect().toJSON()))
+     for(const [i,b] of spots.entries())for(const c of spots.slice(i+1))assert.ok(Math.hypot(c.x-b.x,c.y-b.y)>=38)
+     await click('[data-room="1"]')
+     assert.equal(await page.innerText('#sr-title'),'动力电池')
+     await click('#sr-return')
+     await click('#sr-home')
+     await wait(510)
+     const anchor='[data-spot="2"]'
+     const near=await page.locator(anchor).boundingBox()
+     await finger('touchStart',[[140,366],[245,366]])
+     for(let i=1;i<=6;i++)await finger('touchMove',[[140-i*3,366],[245+i*3,366]])
+     await finger('touchEnd',[])
+     await wait(320)
+     const far=await page.locator(anchor).boundingBox()
+     assert.ok(near&&far&&Math.hypot(near.x-far.x,near.y-far.y)>5,JSON.stringify({near,far}))
+     note.zoom={near,far}
+     await capture('03_双指缩放')
+     await click('#sr-home');await wait(500)
+     pass('单指旋转、双指缩放、复原')
+   }
+   await click('[data-spot="2"]')
+   assert.equal(await page.getAttribute('[data-room="2"]','aria-pressed'),'true')
+   await click('#sr-go')
+   if(touch){
+      await click('#headMore')
+      assert.ok(await page.isVisible('#tour'))
+      await press('Escape')
+      assert.equal(await page.getAttribute('#headMore','aria-expanded'),'false')
+      assert.ok(await isFocused('#headMore'))
+      await click('#leftToggle')
+   }
+   assert.equal(await page.getAttribute('#tree .chosen','data-node'),'F_Rotor')
+   await page.fill('#query','不存在的 EV 01 部件')
+   assert.match(await page.innerText('#tree'),/没有匹配/)
+   await capture('04_空结果')
+   await click('#clearQuery')
+   const first='#tree .branch.l0:first-child .toggle'
+   await focus(first)
+   const old=await page.getAttribute(first,'aria-expanded')
+   await press('Enter')
+   assert.notEqual(await page.getAttribute(first,'aria-expanded'),old)
+   assert.ok(await isFocused(first))
+   await press('Tab')
+   assert.ok(await isFocused('#tree .branch.l0:first-child .bname'))
+   await press('Enter')
+   assert.ok(await isFocused('#tree .chosen .bname'))
+   if(touch){
+     await click('#rightToggle')
+     assert.ok(await page.isVisible('#right'))
+     assert.ok(!await page.isVisible('#left'))
+     await click('#rightToggle')
+   }
+   pass('热点选件、工程联动、结构树空状态与键盘连续操作')
+   await click('[data-area=research]')
+   await page.waitForSelector('#lxCharge:enabled')
+   await click('#studyCell')
+   const toggle=arm+'.labToggle'
+   if(touch){
+      await click(toggle)
+      assert.ok(await isFocused('.labDone'))
+      await press('Escape')
+      assert.ok(await isFocused('.labToggle'))
+      assert.equal(await page.getAttribute(toggle,'aria-expanded'),'false')
+      await click(toggle)
+   }
+   const input=arm+'[name=soh]'
+   await page.fill(input,'59')
+   await click(act('run'))
+   assert.ok(await page.locator(input).evaluate(el=>el.validity.rangeUnderflow))
+   assert.equal(await page.locator(arm+'.labDetail').count(),0)
+   await capture('05_SOH范围')
+   await page.fill(input,'89')
+   await press('Enter')
+   await page.waitForSelector(arm+'.labDetail')
+   await capture('06_电热计算')
+   await page.selectOption(act('signal'),'moduleSpread')
+   const [dl]=await Promise.all([page.waitForEvent('download'),click(act('svg'))])
+   await dl.saveAs(dir+'/'+width+'_温差.svg')
+   assert.match(readFileSync(dir+'/'+width+'_温差.svg','utf8'),/模组温差/)
+   const [data]=await Promise.all([page.waitForEvent('download'),click(act('json'))])
+   const result=JSON.parse(readFileSync(await data.path(),'utf8'))
+   assert.equal(result.request.options.soh,89)
+   assert.equal(result.result.series.length,3)
+   await page.locator(arm+'.labFigure').scrollIntoViewIfNeeded()
+   assert.ok(await page.locator(arm+'.labFigure').evaluate(e=>e.scrollWidth===e.clientWidth))
+   await capture('07_温差曲线')
+   await click(arm+'tr[data-id=rc1] button')
+   await click(act('replay'))
+   await page.waitForSelector('#lxCharge:enabled')
+   await click('#lxLast')
+   assert.equal(await page.innerText('#lxTime'),'1800 s')
+   pass('超限输入阻断、修改 SOH、键盘提交、导出与三维回放')
+   await click('#studyScan')
+   if(touch)await click(toggle)
+   assert.ok(await page.isDisabled(act('run')))
+   assert.ok(await page.isEnabled(act('legacy')))
+   await capture('08_离线禁用状态')
+   if(touch)await click(arm+'.labDone')
+   await click('#studyValidate')
+   await page.waitForSelector('#validatePanel [data-v=title]')
+   await page.setInputFiles('#validatePanel [data-v=file]',{name:'missing.csv',mimeType:'text/csv',buffer:Buffer.from('time_s,speed_kmh\n0,0\n1,2\n2,0')})
+   await page.waitForSelector('#validatePanel [data-v=error]')
+   const cause=await page.innerText('#validatePanel [data-v=error]')
+   assert.match(cause,/pack_kw|电池端功率/)
+   assert.ok(await page.isDisabled('#validationTools button'))
+   await capture('09_缺列反馈')
+   await click('[data-v=drive]')
+   await page.waitForSelector('#validatePanel [data-v=title]')
+   assert.ok(await page.isEnabled('#validationTools button'))
+   await click('[data-area=showroom]')
+   assert.equal(await page.getAttribute(paint,'aria-pressed'),'true')
+   assert.deepEqual(errors,[])
+   pass('离线禁用、导入缺列、有效数据恢复与返回展厅')
+   await page.close()
+ }
+}finally{
+ writeFileSync(dir+'/interaction.json',JSON.stringify(logs,null,2))
+ await browser.close()
+}

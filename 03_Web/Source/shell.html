@@ -1,0 +1,46 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; connect-src data: blob:; worker-src blob:; font-src data:">
+<title>EV 01 · 纯电动汽车结构与动力分析</title><style>/*STYLE*/</style></head>
+<body>
+<header>
+<div class="brand"><svg viewBox="0 0 50 40" width="44"><path fill="#56e1e4" d="M1 5h11l12 20L36 5h12L27 37h-7Z"/><path fill="#fff" d="M18 5h12l-6 10Z"/></svg><div>VECTOR <span>EV</span><small>整车结构与动力分析</small></div></div>
+<div id="areas" aria-label="工作区"><button data-area="showroom" aria-pressed="false">展厅</button><button data-area="engine" aria-pressed="true">工程</button><button data-area="research" aria-pressed="false">科研</button></div>
+<nav id="researchMenu" aria-label="科研专题"><button id="studyReplay" data-lab="replay" class="on">三维回放</button><button id="studyControl" data-lab="control">转矩分配</button><button id="studyCell" data-lab="cell">电池电热</button><button id="studyWinter" data-lab="winter">低温续航</button><button id="studyScan" data-lab="optimize">参数优化</button><button id="studyValidate" data-lab="validation">实车验证</button></nav>
+<nav><button data-tab="structure" class="on" data-i="box">整车结构</button><button data-tab="drive" data-i="activity">动力仿真</button><button data-tab="compare" data-i="columns">方案对比</button><button data-tab="cycle" data-i="route">工况分析</button></nav>
+<button id="headMore" aria-expanded="false" aria-controls="headTools">工具</button>
+<div class="headops" id="headTools"><button id="tour" data-i="monitor">自动讲解</button><i></i><button id="shot" data-i="camera" title="截取高清三维视口"></button><button id="focus" data-i="scan" title="纯净展示"></button><button id="full" data-i="max" title="全屏"></button><button id="reset" data-i="reset" title="恢复初始状态"></button><button id="settings" data-i="settings" title="视图设置"></button></div>
+</header>
+<main>
+<aside id="left"><h3><span data-i="layers">结构树</span><button id="collapseTree" data-i="fold" title="收起全部零件"></button></h3>
+<div class="search"><span data-i="search"></span><input id="query" placeholder="搜索部件或编号" autocomplete="off"><button id="clearQuery" data-i="x" title="清空搜索"></button></div>
+<div class="treehead"><strong data-i="car">EV 01</strong><span>双电机四驱</span><button id="seeAll" data-i="eye" title="恢复全部系统"></button></div>
+<div id="tree"></div>
+<div class="leftfoot"><div class="row"><b>系统可见度</b><output id="opacityLabel">100%</output></div><select id="sys"></select><input type="range" min="0" max="100" value="100" id="opacity"></div>
+</aside>
+<section id="stage">
+<div id="viewport"><div id="labels"></div><div id="tip"></div></div>
+<div class="stagehead"><div><div class="eyebrow"><span></span>EV 01 <em>/</em> 800 V · AWD</div><button id="modeName" data-i="down">整车外观</button></div>
+<div class="viewbar"><button id="cammenu" data-i="cube">等轴视图</button><button id="home" data-i="home" title="恢复视角"></button><button id="orbit" data-i="orbit" title="自动环绕"></button><button id="ortho" data-i="box" title="切换正交投影"></button><button id="ruler" data-i="ruler" title="三维工程测量"></button></div></div>
+<button id="leftToggle" data-i="left" title="切换结构树"></button><button id="rightToggle" data-i="right" title="切换参数栏"></button>
+<div id="compass"></div><div id="hint">左键旋转　右键平移　滚轮缩放　双击聚焦</div>
+<div id="tools"></div><div id="guide"></div><div id="instruction"></div>
+<div id="dock"></div><div id="loading"><b>EV 01</b> 正在载入离线三维模型…</div>
+</section>
+<aside id="right"><div id="rtabs"><button data-panel="run" class="on">运行参数</button><button data-panel="spec">车辆设计</button><button data-panel="info">零件信息</button></div>
+<div class="scroll" id="panel"></div><div id="rightfoot"><button id="resetP" data-i="reset">重置参数</button><button id="export" data-i="download">数据导出</button></div>
+</aside>
+</main>
+<footer><div class="transport">
+<button id="rewind" data-i="back" title="仿真复位"></button><button id="play" title="启动或暂停仿真"></button>
+<select id="preset" title="演示工况"></select><select id="rate" title="仿真时间倍率"><option>0.1×</option><option>0.5×</option><option selected>1×</option><option>2×</option><option>5×</option></select>
+<output id="clock">0.0 s</output><input type="range" min="0" max="1" value="0" id="time" title="暂停后回看仿真记录">
+<span id="runstatus"></span><button id="slow" data-i="gauge" title="仅降低电驱及车轮的演示角速度">转动慢放</button>
+<select id="span" title="图表显示时长"><option value="10">10 秒</option><option selected value="30">30 秒</option><option value="120">120 秒</option></select><button id="chartsToggle" data-i="down" title="展开或收起曲线"></button>
+</div><div id="charts"></div>
+<div class="status"><span><i></i>本地运行</span><span>参数化虚拟样车　/　教学模型</span><span id="stats"></span><span id="fps"></span><span>WEBGL 2</span></div></footer>
+<div id="menu" hidden></div><div id="toast" hidden></div>
+<dialog id="modal"><div id="modalTitle"></div><div id="modalBody"></div></dialog>
+<input type="file" id="csv" accept=".csv,text/csv" hidden>
+<div id="report"></div>
+<script id="asset" type="application/octet-stream">/*MODEL*/</script><script>/*APP*/</script></body></html>

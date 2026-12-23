@@ -1,0 +1,1277 @@
+{
+  "progress": [
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 0,
+      "total": 0,
+      "link": "closed",
+      "ms": 1797952514991
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 0,
+      "total": 0,
+      "link": "closed",
+      "ms": 1797952514993
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 3,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952515216
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 8,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952515441
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 10,
+      "total": 480,
+      "link": "starting",
+      "ms": 1797952517591
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 16,
+      "total": 480,
+      "link": "starting",
+      "ms": 1797952517817
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 20,
+      "total": 480,
+      "link": "starting",
+      "ms": 1797952518044
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 25,
+      "total": 480,
+      "link": "starting",
+      "ms": 1797952518268
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 31,
+      "total": 480,
+      "link": "starting",
+      "ms": 1797952518492
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 36,
+      "total": 480,
+      "link": "starting",
+      "ms": 1797952518717
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 39,
+      "total": 480,
+      "link": "starting",
+      "ms": 1797952518944
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 45,
+      "total": 480,
+      "link": "starting",
+      "ms": 1797952519166
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 50,
+      "total": 480,
+      "link": "starting",
+      "ms": 1797952519391
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 55,
+      "total": 480,
+      "link": "starting",
+      "ms": 1797952519614
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 60,
+      "total": 480,
+      "link": "starting",
+      "ms": 1797952519836
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 65,
+      "total": 480,
+      "link": "starting",
+      "ms": 1797952520068
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 70,
+      "total": 480,
+      "link": "ready",
+      "ms": 1797952520295
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 74,
+      "total": 480,
+      "link": "ready",
+      "ms": 1797952520517
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 79,
+      "total": 480,
+      "link": "ready",
+      "ms": 1797952520742
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 84,
+      "total": 480,
+      "link": "ready",
+      "ms": 1797952520967
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 89,
+      "total": 480,
+      "link": "ready",
+      "ms": 1797952521191
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 94,
+      "total": 480,
+      "link": "ready",
+      "ms": 1797952521416
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 99,
+      "total": 480,
+      "link": "ready",
+      "ms": 1797952521640
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 104,
+      "total": 480,
+      "link": "ready",
+      "ms": 1797952521866
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 108,
+      "total": 480,
+      "link": "ready",
+      "ms": 1797952522091
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 113,
+      "total": 480,
+      "link": "ready",
+      "ms": 1797952522316
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 118,
+      "total": 480,
+      "link": "ready",
+      "ms": 1797952522540
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 123,
+      "total": 480,
+      "link": "ready",
+      "ms": 1797952522766
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 128,
+      "total": 480,
+      "link": "ready",
+      "ms": 1797952522991
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 133,
+      "total": 480,
+      "link": "ready",
+      "ms": 1797952523217
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 136,
+      "total": 480,
+      "link": "ready",
+      "ms": 1797952523443
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 141,
+      "total": 480,
+      "link": "ready",
+      "ms": 1797952523667
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 145,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952523893
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 150,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952524117
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 155,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952524341
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 160,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952524588
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 165,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952524817
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 170,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952525041
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 175,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952525267
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 180,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952525491
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 185,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952525717
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 189,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952525942
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 194,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952526166
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 199,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952526392
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 204,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952526616
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 209,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952526841
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 214,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952527067
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 219,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952527292
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 224,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952527517
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 228,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952527741
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 233,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952527967
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 238,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952528192
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 244,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952528417
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 249,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952528642
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 255,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952528867
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 260,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952529092
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 265,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952529317
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 270,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952529542
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 275,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952529767
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 280,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952529992
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 284,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952530217
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 291,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952530442
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 296,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952530667
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 301,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952530892
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 306,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952531117
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 311,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952531341
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 316,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952531567
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 321,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952531792
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 328,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952532016
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 332,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952532242
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 337,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952532466
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 342,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952532692
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 347,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952532916
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 353,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952533141
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 358,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952533365
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 364,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952533593
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 368,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952533816
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 374,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952534041
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 379,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952534266
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 384,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952534492
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 389,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952534719
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 394,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952534941
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 399,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952535166
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 404,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952535391
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 409,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952535616
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 414,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952535841
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 421,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952536066
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 426,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952536291
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 431,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952536517
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 438,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952536741
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 443,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952536966
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 449,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952537191
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 454,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952537416
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 459,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952537641
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 464,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952537867
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 469,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952538091
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "running",
+      "done": 476,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952538316
+    },
+    {
+      "id": "20261222_231514_979213_optimize",
+      "state": "done",
+      "done": 480,
+      "total": 480,
+      "link": "closed",
+      "ms": 1797952538589
+    }
+  ],
+  "connect": {
+    "pid": 17124,
+    "rev": 1,
+    "params": {
+      "mode": "speed",
+      "target": 60,
+      "throttle": 50,
+      "brake": 0,
+      "steering": 0,
+      "load": 0,
+      "grade": 0,
+      "ambient": 25,
+      "soc": 80,
+      "split": 40,
+      "regen": 70,
+      "flow": 12,
+      "fan": 70,
+      "pump": true,
+      "ratio": 9,
+      "capacity": 100,
+      "modules": 12,
+      "front": 150,
+      "rear": 220,
+      "radius": 0.35,
+      "wheelbase": 2.95,
+      "trackF": 1.63,
+      "trackR": 1.64,
+      "clearance": 0.14,
+      "charge": 120,
+      "layout": "single",
+      "open": 0
+    }
+  },
+  "beforeClose": {
+    "frame": 138,
+    "fps": 24,
+    "frameEnd": 250,
+    "eye": [
+      3.3020853996276855,
+      5.438426971435547,
+      2.5558180809020996
+    ],
+    "lens": 41,
+    "ortho": true,
+    "scale": 6.383145332336426,
+    "locked": false,
+    "perspective": "CAMERA",
+    "rot": {
+      "Wheel_FL": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "Wheel_FR": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "F_Motor_Spin": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "F_Layshaft_Spin": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "R_Motor_Spin": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    "materials": {
+      "Bonnet": "EV_Pearl",
+      "Deck": "EV_Pearl"
+    },
+    "file": "07_StreamCheck/projects/EV_Live.blend",
+    "dirty": false
+  },
+  "id": "20261222_231514_979213_optimize",
+  "reconnect": {
+    "pid": 44412,
+    "rev": 1,
+    "params": {
+      "mode": "speed",
+      "target": 60,
+      "throttle": 50,
+      "brake": 0,
+      "steering": 0,
+      "load": 0,
+      "grade": 0,
+      "ambient": 25,
+      "soc": 80,
+      "split": 40,
+      "regen": 70,
+      "flow": 12,
+      "fan": 70,
+      "pump": true,
+      "ratio": 9,
+      "capacity": 100,
+      "modules": 12,
+      "front": 150,
+      "rear": 220,
+      "radius": 0.35,
+      "wheelbase": 2.95,
+      "trackF": 1.63,
+      "trackR": 1.64,
+      "clearance": 0.14,
+      "charge": 120,
+      "layout": "single",
+      "open": 0
+    }
+  },
+  "choice": {
+    "id": "D028",
+    "design": {
+      "modules": 10,
+      "front": 115,
+      "rear": 260,
+      "ratio": 10.5,
+      "flow": 8,
+      "split": 30,
+      "capacity": 91.667,
+      "pump": true
+    },
+    "geometry": {
+      "teeth": [
+        16,
+        56,
+        18,
+        54
+      ],
+      "archGapMm": 65,
+      "cells": 180,
+      "rows": 5,
+      "trayGapMm": 172,
+      "layout": "single",
+      "centerDistanceMm": 144
+    },
+    "feasible": true,
+    "maxError": 1.4210854715202004e-14,
+    "peakRate": 52.62541511085012,
+    "violations": 0,
+    "firstLimit": "45 s · 回收净发电不足，机械制动",
+    "firstError": "",
+    "km": 23.266277777777855,
+    "peakTemp": 25.127944534862614,
+    "peakModule": 25.13490496455531,
+    "peakDelta": 0.015255877628149506,
+    "tempFloor": 25,
+    "kWh100": 22.866983836605073,
+    "total100": 22.866983836605073,
+    "netKWh": 5.320295978824101,
+    "driveKWh": 5.320295978824101,
+    "used": 5.769812814684037,
+    "recovered": 0.4495168358599362,
+    "regenElectric": 0.49934154977068657,
+    "friction": 0.4675294748080023,
+    "braking": 1.3022188837543995,
+    "loss": 1.6554416959910498,
+    "gearLoss": 0.17409066399943918,
+    "aux": 0.3309999999999717,
+    "wheel": 3.15976361883343,
+    "heater": 0,
+    "cabin": 0,
+    "cooling": 0.10599999999999522,
+    "grid": 0,
+    "parkedKWh": 0,
+    "initialC": 25,
+    "startSOC": 80,
+    "initialCabin": 25,
+    "endCabin": 25,
+    "comfort": 0,
+    "minSOC": 74.36946771249981,
+    "endSOC": 74.41447558577863,
+    "endC": 25.12628621901283,
+    "heat": 0.017983142200432258,
+    "polar": 0.00007795116473078693,
+    "source": 5.338357072189072,
+    "thermalIn": 0.017983142200432258,
+    "thermalOut": 0.0035127936526225174,
+    "thermalStored": 0.014470348547810862,
+    "electricalResidual": -1.9185265084497444e-13,
+    "thermalResidual": -1.1206313654810174e-15,
+    "balance": 2.0961010704922955e-13,
+    "mass": 2060.335,
+    "rangeEstimateKm": 291.5821906171876,
+    "rangeKm": 291.5821906171876,
+    "rangeStatus": "按本趟 SOC 降幅外推至 10%",
+    "accel": 3.6838785778743466,
+    "checkKWh": {
+      "电驱": 2.0961010704922955e-13,
+      "电池": -1.9184653865522705e-13,
+      "电池传热": -1.1206313654810174e-15,
+      "产热": 0,
+      "驻车": 0
+    },
+    "violation": 0,
+    "rejected": [],
+    "admissible": true,
+    "origins": [
+      [
+        11,
+        2
+      ]
+    ],
+    "pareto": true
+  },
+  "measured": {
+    "wheelbase": 2.95,
+    "trackF": 1.63,
+    "trackR": 1.64,
+    "radius": 0.35,
+    "clearance": 0.14,
+    "modules": 10,
+    "cells": 180,
+    "ratio": 10.5,
+    "teeth": [
+      16,
+      56,
+      18,
+      54
+    ],
+    "front": 115,
+    "rear": 260,
+    "layout": "single",
+    "doorAngle": 0,
+    "wheelAngle": 0
+  },
+  "wltc": {
+    "state": {
+      "seq": 2,
+      "frame": 19105,
+      "t": 796,
+      "distance": 5141.805555555599,
+      "speed": 54.6,
+      "soc": 78.76232636102354,
+      "power": -22.622596297717116,
+      "rpm": 3724.225668350351,
+      "rot": [
+        117.52698412698513,
+        117.52698412698513,
+        117.52698412698513,
+        117.52698412698513
+      ],
+      "playing": false,
+      "actual": {
+        "Wheel_FL": [
+          0.6004214286804199,
+          0,
+          -0.7996837496757507,
+          0
+        ],
+        "Rotor_FL": [
+          0.6004214286804199,
+          0,
+          -0.7996837496757507,
+          0
+        ],
+        "Shaft_FL": [
+          0.6004214286804199,
+          0,
+          -0.7996837496757507,
+          0
+        ],
+        "Wheel_FR": [
+          0.6004214286804199,
+          0,
+          -0.7996837496757507,
+          0
+        ],
+        "Rotor_FR": [
+          0.6004214286804199,
+          0,
+          -0.7996837496757507,
+          0
+        ],
+        "Shaft_FR": [
+          0.6004214286804199,
+          0,
+          -0.7996837496757507,
+          0
+        ],
+        "Wheel_RL": [
+          0.6004214286804199,
+          0,
+          -0.7996837496757507,
+          0
+        ],
+        "Rotor_RL": [
+          0.6004214286804199,
+          0,
+          -0.7996837496757507,
+          0
+        ],
+        "Shaft_RL": [
+          0.6004214286804199,
+          0,
+          -0.7996837496757507,
+          0
+        ],
+        "Wheel_RR": [
+          0.6004214286804199,
+          0,
+          -0.7996837496757507,
+          0
+        ],
+        "Rotor_RR": [
+          0.6004214286804199,
+          0,
+          -0.7996837496757507,
+          0
+        ],
+        "Shaft_RR": [
+          0.6004214286804199,
+          0,
+          -0.7996837496757507,
+          0
+        ],
+        "F_Motor_Spin": [
+          0.4679180383682251,
+          0,
+          0.8837718367576599,
+          0
+        ],
+        "F_Layshaft_Spin": [
+          0.9354424476623535,
+          0,
+          -0.3534790277481079,
+          0
+        ],
+        "F_Output_Spin": [
+          0.6004214286804199,
+          0,
+          -0.7996837496757507,
+          0
+        ],
+        "R_Motor_Spin": [
+          0.4679180383682251,
+          0,
+          0.8837718367576599,
+          0
+        ],
+        "R_Layshaft_Spin": [
+          0.9354424476623535,
+          0,
+          -0.3534790277481079,
+          0
+        ],
+        "R_Output_Spin": [
+          0.6004214286804199,
+          0,
+          -0.7996837496757507,
+          0
+        ]
+      }
+    },
+    "physical": {
+      "frame": 19105,
+      "fps": 24,
+      "frameEnd": 37009,
+      "eye": [
+        3.3020853996276855,
+        5.438426971435547,
+        2.5558180809020996
+      ],
+      "lens": 41,
+      "ortho": true,
+      "scale": 6.383145332336426,
+      "locked": false,
+      "perspective": "CAMERA",
+      "rot": {
+        "Wheel_FL": [
+          0.6004214286804199,
+          0,
+          -0.7996837496757507,
+          0
+        ],
+        "Wheel_FR": [
+          0.6004214286804199,
+          0,
+          -0.7996837496757507,
+          0
+        ],
+        "F_Motor_Spin": [
+          0.4679180383682251,
+          0,
+          0.8837718367576599,
+          0
+        ],
+        "F_Layshaft_Spin": [
+          0.9354424476623535,
+          0,
+          -0.3534790277481079,
+          0
+        ],
+        "R_Motor_Spin": [
+          0.4679180383682251,
+          0,
+          0.8837718367576599,
+          0
+        ]
+      },
+      "materials": {
+        "Bonnet": "EV_Pearl",
+        "Deck": "EV_Pearl"
+      },
+      "file": "07_StreamCheck/projects/EV_Live.blend",
+      "dirty": false
+    }
+  },
+  "timestamps": [
+    {
+      "t": 0,
+      "frame": 1
+    },
+    {
+      "t": 1.25,
+      "frame": 31
+    },
+    {
+      "t": 5.125,
+      "frame": 124
+    },
+    {
+      "t": 6.875,
+      "frame": 166
+    }
+  ],
+  "csvEnd": {
+    "frame": 166,
+    "fps": 24,
+    "frameEnd": 37009,
+    "eye": [
+      3.3020853996276855,
+      5.438426971435547,
+      2.5558180809020996
+    ],
+    "lens": 41,
+    "ortho": true,
+    "scale": 6.383145332336426,
+    "locked": false,
+    "perspective": "CAMERA",
+    "rot": {
+      "Wheel_FL": [
+        0.9817409515380859,
+        0,
+        0.1902226209640503,
+        0
+      ],
+      "Wheel_FR": [
+        0.9817409515380859,
+        0,
+        0.1902226209640503,
+        0
+      ],
+      "F_Motor_Spin": [
+        0.15112245082855225,
+        0,
+        -0.9885150790214539,
+        0
+      ],
+      "F_Layshaft_Spin": [
+        0.8396452069282532,
+        0,
+        -0.5431353449821472,
+        0
+      ],
+      "R_Motor_Spin": [
+        0.15112245082855225,
+        0,
+        -0.9885150790214539,
+        0
+      ]
+    },
+    "materials": {
+      "Bonnet": "EV_Pearl",
+      "Deck": "EV_Pearl"
+    },
+    "file": "07_StreamCheck/projects/EV_Live.blend",
+    "dirty": false
+  }
+}

@@ -1,0 +1,35 @@
+import {browser,page,events,shot,input,click,rev,until,wait,open,check} from './harness.mjs'
+import {writeFileSync,readFileSync} from 'node:fs'
+import assert from 'node:assert/strict'
+try{
+ await open()
+ const measured=events.find(m=>m.measured).measured
+ assert.equal(measured.wheelbase,2.95)
+ assert.equal(measured.ratio,9)
+ assert.equal(measured.cells,216)
+ await page.setViewportSize({width:2560,height:1440})
+ await shot('07-Launch')
+ await input('#panel [data-param="wheelbase"]',2.97)
+ await until(()=>events.some(e=>e.measured?.wheelbase===2.97))
+ await input('#door',66)
+ await until(()=>events.some(e=>e.measured?.doorAngle===-39.6))
+ await click('#renderStill')
+ await until(()=>events.some(e=>e.type==='job'&&e.status==='running'))
+ await click('#reset')
+ await until(()=>events.findLast(e=>e.measured).measured.wheelbase===2.95)
+ await until(()=>events.some(e=>e.type==='job'&&e.status!=='running'),180)
+ const job=events.filter(m=>m.type==='job').at(-1)
+ assert.equal(job.status,'done')
+ await click('#results')
+ await page.waitForFunction(()=>document.querySelector('#artifacts img')?.naturalWidth===3840)
+ await shot('08-Still')
+ await click('#closeModal');await click('#saveLive')
+ await until(()=>events.some(e=>e.type==='saved'))
+ await wait(900)
+ const original=JSON.parse(readFileSync('tests/original.json'))
+ await page.setViewportSize({width:1920,height:1080})
+ await click('[data-panel=spec]');await shot('10-Ready')
+ check()
+ writeFileSync('tests/still.json',JSON.stringify({job,baseline:measured,restored:events.findLast(e=>e.measured).measured},null,2))
+ console.log('PASS',job.file)
+}finally{await browser.close()}

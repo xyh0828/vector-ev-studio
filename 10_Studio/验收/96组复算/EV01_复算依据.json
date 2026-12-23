@@ -1,0 +1,62 @@
+{
+  "cases": [
+    {
+      "key": "WLTC",
+      "ambient": -10,
+      "soc": 80
+    },
+    {
+      "key": "WLTC",
+      "ambient": -10,
+      "soc": 98
+    },
+    {
+      "key": "WLTC",
+      "ambient": 25,
+      "soc": 80
+    },
+    {
+      "key": "WLTC",
+      "ambient": 25,
+      "soc": 98
+    },
+    {
+      "key": "CLTC",
+      "ambient": -10,
+      "soc": 80
+    },
+    {
+      "key": "CLTC",
+      "ambient": -10,
+      "soc": 98
+    },
+    {
+      "key": "CLTC",
+      "ambient": 25,
+      "soc": 80
+    },
+    {
+      "key": "CLTC",
+      "ambient": 25,
+      "soc": 98
+    }
+  ],
+  "solver_sha256": {
+    "sim.mjs": "cb5b05a1b99d2df0a89ea8579d68d9bff9818549005aaa01118263d968ae6111",
+    "motor-map.mjs": "5f87e5017832abf0eabd369894edbd60086313c83bbcdb0f1d013e4166b28264",
+    "mg2-data.mjs": "5d3593b07f5c073f66db521437b5f92d5574403041f2b392e24884f11b00c7e0",
+    "cycles.mjs": "9eb03a8c06182b4ea80801b7ce3ca274b881c06798ff1dfb5e7889ca1c1511af",
+    "cycle-data.mjs": "a37177633e616b5636c95a6b9e4db9ee0808ff3d5d3ad5be7b1cec3ee16f9fe7",
+    "experiments.mjs": "35da24734eef429902ab592c4b213714ca71a072caa8495a999d49199f395379"
+  },
+  "maxAbsBalanceKWh": 4.2810199829546036e-13,
+  "baselineDelta": {
+    "netKWh100km": 0.17178652283854845,
+    "accelSeconds": 0.0,
+    "driveLossKWh": 0.02875376585190348,
+    "recoveredKWh": 7.63292398298851e-05,
+    "km": 0.0,
+    "endSOC": 0.026937007891746134
+  },
+  "paretoChanged": 0
+}

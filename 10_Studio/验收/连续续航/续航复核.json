@@ -1,0 +1,210 @@
+{
+  "before": {
+    "id": "20261222_233619_437534_winter",
+    "kind": "winter",
+    "state": "running",
+    "label": "PTC",
+    "done": 1,
+    "total": 20
+  },
+  "after": {
+    "id": "20261222_233619_437534_winter",
+    "kind": "winter",
+    "state": "running",
+    "label": "热泵",
+    "done": 2,
+    "total": 20
+  },
+  "done": {
+    "id": "20261222_233619_437534_winter",
+    "kind": "winter",
+    "state": "done",
+    "label": "保存与复核",
+    "done": 20,
+    "total": 20,
+    "seconds": 15.008477599942125
+  },
+  "seconds": 15.008477599942125,
+  "checks": [
+    {
+      "id": "winter0",
+      "ambient": -10,
+      "soc": 80,
+      "system": "PTC",
+      "estimate": 166.31674777340416,
+      "rangeKm": 212.28983333333878,
+      "delta": 45.97308555993462
+    },
+    {
+      "id": "winter1",
+      "ambient": -10,
+      "soc": 80,
+      "system": "热泵",
+      "estimate": 183.0206904473288,
+      "rangeKm": 235.79227872513795,
+      "delta": 52.771588277809144
+    },
+    {
+      "id": "winter2",
+      "ambient": -10,
+      "soc": 80,
+      "system": "热泵 · 无回收",
+      "estimate": 172.96557223074188,
+      "rangeKm": 217.61354474011924,
+      "delta": 44.647972509377354
+    },
+    {
+      "id": "winter3",
+      "ambient": -10,
+      "soc": 80,
+      "system": "热泵 · 外接预热",
+      "estimate": 224.92568931377397,
+      "rangeKm": 241.7498813811963,
+      "delta": 16.82419206742233
+    },
+    {
+      "id": "winter4",
+      "ambient": -10,
+      "soc": 80,
+      "system": "热泵 · 车载预热",
+      "estimate": 216.28026698229158,
+      "rangeKm": 233.71673609311568,
+      "delta": 17.436469110824106
+    },
+    {
+      "id": "winter5",
+      "ambient": -10,
+      "soc": 98,
+      "system": "PTC",
+      "estimate": 219.8804501312859,
+      "rangeKm": 274.0389634387756,
+      "delta": 54.15851330748973
+    },
+    {
+      "id": "winter6",
+      "ambient": -10,
+      "soc": 98,
+      "system": "热泵",
+      "estimate": 242.32983789815563,
+      "rangeKm": 305.25663232910443,
+      "delta": 62.9267944309488
+    },
+    {
+      "id": "winter7",
+      "ambient": -10,
+      "soc": 98,
+      "system": "热泵 · 无回收",
+      "estimate": 228.80820978100982,
+      "rangeKm": 282.08866666667376,
+      "delta": 53.28045688566394
+    },
+    {
+      "id": "winter8",
+      "ambient": -10,
+      "soc": 98,
+      "system": "热泵 · 外接预热",
+      "estimate": 298.7837280773101,
+      "rangeKm": 310.7407462098177,
+      "delta": 11.957018132507585
+    },
+    {
+      "id": "winter9",
+      "ambient": -10,
+      "soc": 98,
+      "system": "热泵 · 车载预热",
+      "estimate": 287.2940108330648,
+      "rangeKm": 302.896983870846,
+      "delta": 15.602973037781169
+    },
+    {
+      "id": "winter10",
+      "ambient": 25,
+      "soc": 80,
+      "system": "PTC",
+      "estimate": 320.0150353353398,
+      "rangeKm": 303.6286370440037,
+      "delta": -16.386398291336093
+    },
+    {
+      "id": "winter11",
+      "ambient": 25,
+      "soc": 80,
+      "system": "热泵",
+      "estimate": 320.0150353353398,
+      "rangeKm": 303.6286370440037,
+      "delta": -16.386398291336093
+    },
+    {
+      "id": "winter12",
+      "ambient": 25,
+      "soc": 80,
+      "system": "热泵 · 无回收",
+      "estimate": 290.6454707133385,
+      "rangeKm": 275.344735206387,
+      "delta": -15.300735506951526
+    },
+    {
+      "id": "winter13",
+      "ambient": 25,
+      "soc": 80,
+      "system": "热泵 · 外接预热",
+      "estimate": 320.0150353353398,
+      "rangeKm": 303.6286370440037,
+      "delta": -16.386398291336093
+    },
+    {
+      "id": "winter14",
+      "ambient": 25,
+      "soc": 80,
+      "system": "热泵 · 车载预热",
+      "estimate": 319.1436383910344,
+      "rangeKm": 303.11312056855076,
+      "delta": -16.03051782248366
+    },
+    {
+      "id": "winter15",
+      "ambient": 25,
+      "soc": 98,
+      "system": "PTC",
+      "estimate": 426.9266527399163,
+      "rangeKm": 388.4045259077998,
+      "delta": -38.5221268321165
+    },
+    {
+      "id": "winter16",
+      "ambient": 25,
+      "soc": 98,
+      "system": "热泵",
+      "estimate": 426.9266527399163,
+      "rangeKm": 388.4045259077998,
+      "delta": -38.5221268321165
+    },
+    {
+      "id": "winter17",
+      "ambient": 25,
+      "soc": 98,
+      "system": "热泵 · 无回收",
+      "estimate": 387.3734831460483,
+      "rangeKm": 352.8844184243096,
+      "delta": -34.48906472173866
+    },
+    {
+      "id": "winter18",
+      "ambient": 25,
+      "soc": 98,
+      "system": "热泵 · 外接预热",
+      "estimate": 426.9266527399163,
+      "rangeKm": 388.4045259077998,
+      "delta": -38.5221268321165
+    },
+    {
+      "id": "winter19",
+      "ambient": 25,
+      "soc": 98,
+      "system": "热泵 · 车载预热",
+      "estimate": 425.77516438970156,
+      "rangeKm": 388.0649566794369,
+      "delta": -37.71020771026468
+    }
+  ]
+}

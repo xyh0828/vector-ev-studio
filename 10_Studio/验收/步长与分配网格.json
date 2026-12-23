@@ -1,0 +1,225 @@
+{
+  "request": {
+    "p": {
+      "mode": "speed",
+      "target": 60,
+      "throttle": 50,
+      "brake": 0,
+      "steering": 0,
+      "load": 0,
+      "grade": 0,
+      "ambient": 25,
+      "soc": 80,
+      "split": 40,
+      "regen": 70,
+      "flow": 12,
+      "fan": 70,
+      "pump": true,
+      "ratio": 9,
+      "capacity": 100,
+      "modules": 12,
+      "front": 150,
+      "rear": 220,
+      "radius": 0.35,
+      "wheelbase": 2.95,
+      "trackF": 1.63,
+      "trackR": 1.64,
+      "clearance": 0.14,
+      "charge": 120
+    },
+    "options": {
+      "order": 2,
+      "soh": 100,
+      "step": 0.1,
+      "grid": 10,
+      "rate": 200,
+      "penalty": 0.08,
+      "horizon": 8,
+      "cabin": 21,
+      "warm": 15,
+      "heater": 6,
+      "reserve": 10,
+      "repeat": false
+    },
+    "key": "WLTC"
+  },
+  "steps": [
+    {
+      "step": 0.2,
+      "kWh": 5.29191214658782,
+      "endC": 25.100236845633265,
+      "moduleSpread": 0.01597040667161309,
+      "endSOC": 74.91098854670469,
+      "electricalResidual": -3.944389845127183e-14,
+      "thermalResidual": -1.2715523078909996e-15,
+      "vehicleResidual": 4.529709940470639e-14
+    },
+    {
+      "step": 0.1,
+      "kWh": 5.292160659833473,
+      "endC": 25.100260194845646,
+      "moduleSpread": 0.015975017243274436,
+      "endSOC": 74.91074085710436,
+      "electricalResidual": -1.7069378137508917e-13,
+      "thermalResidual": 9.442099879741761e-15,
+      "vehicleResidual": 3.375077994860476e-14
+    },
+    {
+      "step": 0.05,
+      "kWh": 5.292198865105334,
+      "endC": 25.100269993435983,
+      "moduleSpread": 0.015977149538095148,
+      "endSOC": 74.91070020466469,
+      "electricalResidual": -2.6737932614512294e-13,
+      "thermalResidual": -5.403663627667754e-15,
+      "vehicleResidual": 3.232969447708456e-13
+    },
+    {
+      "step": 0.025,
+      "kWh": 5.292218323720181,
+      "endC": 25.100274855615485,
+      "moduleSpread": 0.015978203529055435,
+      "endSOC": 74.91067954308294,
+      "electricalResidual": -2.4518471833986227e-13,
+      "thermalResidual": -1.3806664145299408e-14,
+      "vehicleResidual": 4.929390229335695e-13
+    }
+  ],
+  "grids": [
+    {
+      "grid": 5,
+      "id": "fixed",
+      "kWh100": 22.746056375584644,
+      "peakRate": 53.6342610852337,
+      "violations": 0,
+      "plannerCost": null,
+      "computeMs": 78.49350000000004
+    },
+    {
+      "grid": 5,
+      "id": "rule",
+      "kWh100": 22.764569974439702,
+      "peakRate": 60.00899616506353,
+      "violations": 0,
+      "plannerCost": null,
+      "computeMs": 173.2623999999999
+    },
+    {
+      "grid": 5,
+      "id": "optimal",
+      "kWh100": 22.73749136528916,
+      "peakRate": 52.516572601320505,
+      "violations": 0,
+      "plannerCost": null,
+      "computeMs": 90.27690000000001
+    },
+    {
+      "grid": 5,
+      "id": "dp",
+      "kWh100": 22.74275559484047,
+      "peakRate": 51.4362824271973,
+      "violations": 0,
+      "plannerCost": 5662.836642215327,
+      "computeMs": 181.05079999999998
+    },
+    {
+      "grid": 5,
+      "id": "mpc",
+      "kWh100": 22.74275559484047,
+      "peakRate": 51.4362824271973,
+      "violations": 0,
+      "plannerCost": 5662.8368262404365,
+      "computeMs": 173.9711000000001
+    },
+    {
+      "grid": 10,
+      "id": "fixed",
+      "kWh100": 22.746056375584644,
+      "peakRate": 53.6342610852337,
+      "violations": 0,
+      "plannerCost": null,
+      "computeMs": 80.03459999999995
+    },
+    {
+      "grid": 10,
+      "id": "rule",
+      "kWh100": 22.764569974439702,
+      "peakRate": 60.00899616506353,
+      "violations": 0,
+      "plannerCost": null,
+      "computeMs": 232.20520000000022
+    },
+    {
+      "grid": 10,
+      "id": "optimal",
+      "kWh100": 22.73749136528916,
+      "peakRate": 52.516572601320505,
+      "violations": 0,
+      "plannerCost": null,
+      "computeMs": 151.7178
+    },
+    {
+      "grid": 10,
+      "id": "dp",
+      "kWh100": 22.740167048791104,
+      "peakRate": 50.62343912016475,
+      "violations": 0,
+      "plannerCost": 5660.508162877055,
+      "computeMs": 243.58079999999984
+    },
+    {
+      "grid": 10,
+      "id": "mpc",
+      "kWh100": 22.740167048791104,
+      "peakRate": 50.62343912016475,
+      "violations": 0,
+      "plannerCost": 5660.508286036407,
+      "computeMs": 262.4450999999998
+    },
+    {
+      "grid": 20,
+      "id": "fixed",
+      "kWh100": 22.746056375584644,
+      "peakRate": 53.6342610852337,
+      "violations": 0,
+      "plannerCost": null,
+      "computeMs": 70.92239999999993
+    },
+    {
+      "grid": 20,
+      "id": "rule",
+      "kWh100": 22.764569974439702,
+      "peakRate": 60.00899616506353,
+      "violations": 0,
+      "plannerCost": null,
+      "computeMs": 138.18970000000013
+    },
+    {
+      "grid": 20,
+      "id": "optimal",
+      "kWh100": 22.73749136528916,
+      "peakRate": 52.516572601320505,
+      "violations": 0,
+      "plannerCost": null,
+      "computeMs": 72.44080000000008
+    },
+    {
+      "grid": 20,
+      "id": "dp",
+      "kWh100": 22.739008385506637,
+      "peakRate": 52.10549450744891,
+      "violations": 0,
+      "plannerCost": 5659.474919602323,
+      "computeMs": 156.7315000000001
+    },
+    {
+      "grid": 20,
+      "id": "mpc",
+      "kWh100": 22.739008385506637,
+      "peakRate": 52.10549450744891,
+      "violations": 0,
+      "plannerCost": 5659.474997270684,
+      "computeMs": 216.42740000000003
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+* -text
+*.cmd text eol=crlf
+*.md text eol=lf
+*.py text eol=lf
+*.mjs text eol=lf
+03_Web/Source/cycle-data.mjs -text !eol
+*.css text eol=lf
+*.blend binary
+*.glb binary
+*.png binary
+*.zip binary
+*.mp4 binary
+*.html linguist-generated=true
+**/mg2-data.mjs linguist-generated=true
+**/i3.mjs linguist-generated=true
+**/cycle-data.mjs linguist-generated=true
+10_Studio/验收/** linguist-generated=true

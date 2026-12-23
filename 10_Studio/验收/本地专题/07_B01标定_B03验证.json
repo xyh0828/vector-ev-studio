@@ -1,0 +1,60 @@
+{
+  "names": [
+    "TripB01",
+    "TripB03"
+  ],
+  "source": {
+    "title": "Battery and Heating Data in Real Driving Cycles",
+    "authors": "Matthias Steinstraeter, Johannes Buberger, Dimitar Trifonov",
+    "publisher": "IEEE DataPort · 2020",
+    "url": "https://doi.org/10.21227/6jr9-5235",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "TripB01 和 TripB03 选取 7 列，放电为正"
+  },
+  "methodText": "按时间加权最小二乘标定电池端功率。输入为车速、车速三次项、单位质量动能的正负变化率和常数项。原始采样逐段积分，按累计满 1 s 划窗，保留末窗。功率每窗保持，回充按负功率计算。标定净电量与 SOC 变化估算有效容量。热模型用功率平方与环境温差拟合，按留出行程的预测功率及环境温度积分。留出行程只提供速度、环境和初始状态。未区分坡度、采暖或冷却控制，不能外推至其他车辆。",
+  "features": [
+    "constant",
+    "v_mps",
+    "v_mps^3",
+    "positive_delta_ke_per_kg_s",
+    "negative_delta_ke_per_kg_s"
+  ],
+  "thermal": [
+    "kW^-2 K/s",
+    "1/s"
+  ],
+  "model": {
+    "coef": [
+      1.8214788767199506,
+      0.2650981466390629,
+      0.0002937639858409327,
+      1.7207066597016072,
+      1.428185806446189
+    ],
+    "kWh": 22.316381156711135,
+    "thermal": [
+      0.000007266056843972561,
+      0.00012958311056855313
+    ],
+    "windows": 3252,
+    "seconds": 3251.7,
+    "trainEnergy": 6.404801391976094
+  },
+  "metrics": {
+    "duration_s": 1579.3,
+    "km": 19.39770555555557,
+    "windows": 1580,
+    "rmse_kw": 3.293133891622891,
+    "mae_kw": 2.377169108465819,
+    "measured_kwh": 3.7104776371666723,
+    "sim_kwh": 3.3101750501638283,
+    "relative_pct": -10.788438205182551,
+    "measured_kwh100km": 19.128435713903176,
+    "sim_kwh100km": 17.064776247290663,
+    "measured_recovered_kwh": 1.0130282561248858,
+    "sim_recovered_kwh": 1.0194083571106747,
+    "recovery_error_kwh": 0.006380100985788895,
+    "end_soc_error_pp": 2.1670616892633277,
+    "end_pack_error_c": 0.7606134582304236
+  }
+}

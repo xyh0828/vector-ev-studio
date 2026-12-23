@@ -1,0 +1,7 @@
+# setup.cmd 首次运行时会复制为 ev.local.toml。修改本地文件，保存后重启本机服务。
+# Blender 采用官方 5.2 安装或解压目录。请保留路径两端的英文单引号。
+blender = 'C:\Program Files\Blender Foundation\Blender 5.2\blender.exe'
+# Cycles 生成高清图与展示动画。默认使用 CPU，可改成 OPTIX 指定兼容的 NVIDIA GPU。
+render_device = 'CPU'
+# 仅监听本机。修改后请按实际端口打开网页。
+port = 18642
